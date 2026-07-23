@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa Mundo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Copa Mundo</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Horario
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Canadá</a></li>
+                            <li><a class="dropdown-item" href="#">Argentina</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Estados Unidos</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ciudades
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Canadá</a></li>
+                            <li><a class="dropdown-item" href="#">Argentina</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Estados Unidos</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- CARRUSEL -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                class="active"></button>
+
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://assets1.afa.com.ar/Imagenes/WebN-Estadio.jpg" class="d-block w-100" alt="Canadá">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Canadá</h5>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/330px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg"
+                    class="d-block w-100" alt="Argentina">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Argentina</h5>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://i.ytimg.com/vi/Umr0GrAaWlM/sddefault.jpg" class="d-block w-100" alt="Estados Unidos">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Estados Unidos</h5>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <!-- ACORDEÓN -->
+    <div class="accordion mt-4" id="accordionExample">
+
+        <!-- CANADÁ -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+
+                    Canadá
+                </button>
+            </h2>
+
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+
+                <div class="accordion-body">
+                    <strong>
+                        La selección de fútbol de Canadá está conformada por
+                        jugadores talentosos que compiten en importantes ligas
+                        internacionales. Se destacan por su velocidad,
+                        disciplina táctica y trabajo en equipo.
+                    </strong>
+
+                    <div class="text-center mt-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRphc_qdyOUU_5eS7G9zVoqGJrBebJbjfm9IIQsSG7kpQ&s=10"
+                            width="500px" class="img-fluid" alt="Canadá">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ARGENTINA -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo">
+
+                    Argentina
+                </button>
+            </h2>
+
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+
+                <div class="accordion-body">
+                    <strong>
+                        La selección de fútbol de Argentina está formada por
+                        jugadores de gran talento y reconocimiento
+                        internacional. Se caracterizan por su habilidad técnica,
+                        creatividad y pasión por el juego.
+                    </strong>
+
+                    <div class="text-center mt-3">
+                        <img src="https://www.clarin.com/2018/06/12/rkvsiZAl7_1200x0__1.jpg" width="500px"
+                            class="img-fluid" alt="Argentina">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ESTADOS UNIDOS -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree">
+
+                    Estados Unidos
+                </button>
+            </h2>
+
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+
+                <div class="accordion-body">
+                    <strong>
+                        La selección de fútbol de Estados Unidos está integrada
+                        por jugadores jóvenes y talentosos que participan en
+                        algunas de las mejores ligas del mundo.
+                    </strong>
+
+                    <div class="text-center mt-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEM8KtkzxT0g8F7gyU-m5SacCfokuwoOxQ7k6ANvVvG0KYZ9XRvEmiZ-4&s=10"
+                            width="500px" class="img-fluid" alt="Estados Unidos">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- TABLA -->
+    <div class="container mt-4">
+
+        <h2 class="text-center mb-3">Jugadores Destacados</h2>
+
+        <table class="table table-striped table-bordered">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Posición</th>
+                    <th>Selección</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Alphonso Davies</td>
+                    <td>Defensa</td>
+                    <td>Canadá</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Jonathan David</td>
+                    <td>Delantero</td>
+                    <td>Canadá</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Stephen Eustáquio</td>
+                    <td>Mediocampista</td>
+                    <td>Canadá</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Lionel Messi</td>
+                    <td>Delantero</td>
+                    <td>Argentina</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Julián Álvarez</td>
+                    <td>Delantero</td>
+                    <td>Argentina</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Enzo Fernández</td>
+                    <td>Mediocampista</td>
+                    <td>Argentina</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>Christian Pulisic</td>
+                    <td>Delantero</td>
+                    <td>Estados Unidos</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Weston McKennie</td>
+                    <td>Mediocampista</td>
+                    <td>Estados Unidos</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td>Tim Weah</td>
+                    <td>Delantero</td>
+                    <td>Estados Unidos</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgCRbMKm7ZFHocStspvHLZ-8OtmtG_in-Msyg6Bi2DWQ&s=10"
+            width="300px" class="rounded float-start" alt="...">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiN4tCCzlzLULbu8oL4yEBGc_V6aw92PPohQ_7Gan2FxFDQ7BsTEyNsM1R&s=10"
+            width="300px" class="rounded float-end" alt="...">
+        <img src="https://img.asmedia.epimg.net/resizer/v2/TDV6G2KEJBDJFO5F4AGY2K6E6M.jpg?auth=622fdd57a00825149e1a8770e4645b651b92dc4f0df3eb5db910b00fbf7b6ccb&width=1200&height=1200&focal=945%2C286"
+            width="400px" class="rounded mx-auto d-block" alt="...">
+    </div>
+
+    </div>
+
+</body>
+
+</html>
